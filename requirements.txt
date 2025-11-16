@@ -1,6 +1,8 @@
 python-telegram-bot==20.7
 yt-dlp
+pyaudioop
 instaloader
 pydub
 requests
 shazamio
+
